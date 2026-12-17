@@ -1,0 +1,36 @@
+=== Title (max 30 characters) ===
+Shia Prayer & Quran
+
+=== Short description (max 80 characters) ===
+Ja'fari prayer times, Qibla, adhan alerts & Uthmani Quran. Offline, no ads.
+
+=== Full description (max 4000 characters) ===
+Shia Prayer & Quran — completely free, no ads, and no internet at all.
+
+Ja'fari (Shia) prayer times:
+• Accurate astronomical calculation on your device using the Institute of Geophysics, University of Tehran parameters: Fajr 17.7°, Maghrib 4.5°, Isha 14°, Asr shadow factor 1
+• Fajr, Sunrise, Dhuhr, Asr, Maghrib, Isha, plus Ja'fari midnight and sunset
+• Next prayer highlighted with a live countdown, and the Hijri date
+• Location from GPS, a built-in city list (Calgary, Baghdad, Najaf, Karbala, Mashhad, Qom, Tehran, Mecca, Medina and more), or manual coordinates
+• Works fully offline — the app does not even have internet permission
+
+Qibla direction:
+• Live compass using your phone's sensors pointing to the Kaaba, with turn left/right guidance and vibration when aligned
+
+Customizable adhan alerts:
+• Built-in Arabic voice announcement: "It is now time for Maghrib adhan" for every prayer
+• Or pick your favourite adhan audio file from your phone — one file for all prayers, or a different adhan per prayer
+• Enable/disable each prayer separately, optional alert 5 or 10 minutes before
+• Alerts fire exactly on time even when the app is closed and the screen is off
+
+The Holy Quran in Uthmani script:
+• The complete Mushaf (114 surahs) in Uthmani script with the Amiri Quran font, fully offline
+• Browse and search surahs by name or number, read ayah by ayah with ayah markers
+• Your reading position is saved automatically — "Continue reading" returns you to the exact ayah
+• Adjustable font size and an eye-friendly dark theme
+
+Complete privacy:
+• No ads, no tracking, no data collection, no accounts, no internet
+• Your location is used only on your device to calculate prayer times and Qibla, and never leaves your phone
+
+Quran text: Tanzil Project via AlQuran Cloud. Font: Amiri Quran (OFL licence).

@@ -1,0 +1,35 @@
+سياسة الخصوصية — تطبيق «الصلاة والقرآن الشيعي»
+آخر تحديث: 9 كانون الأول 2026
+
+الخلاصة: هذا التطبيق لا يجمع أي بيانات، ولا يرسل أي بيانات، ولا يحتوي على إعلانات أو أدوات تتبّع. التطبيق لا يملك صلاحية الاتصال بالإنترنت أصلاً، ويعمل بالكامل دون اتصال.
+
+الموقع الجغرافي: إذا منحت التطبيق صلاحية الموقع، يُستخدم موقعك داخل جهازك فقط لحساب مواقيت الصلاة واتجاه القبلة لمكانك. لا يُحفظ على أي خادم، ولا يُرسل إلى أي جهة، ولا يغادر هاتفك أبداً. يمكنك استخدام التطبيق دون صلاحية الموقع باختيار مدينة من القائمة أو إدخال الإحداثيات يدوياً.
+
+البيانات المحفوظة على جهازك: إعدادات التنبيهات، المدينة أو الإحداثيات المختارة، مكان وصولك في قراءة القرآن، واختيار ملف صوت الأذان. لا تغادر جهازك وتُحذف عند حذف التطبيق.
+
+ملفات الصوت: إذا اخترت ملف أذان من هاتفك، يقرأه التطبيق محلياً لتشغيله وقت الصلاة فقط، ولا ينسخه أو يرسله.
+
+جهات خارجية: لا خدمات خارجية ولا مكتبات إعلانات أو تحليلات، ولا مشاركة بيانات مع أي جهة.
+
+الأطفال: محتوى ديني مرجعي، ولا جمع بيانات من أي مستخدم بمن فيهم الأطفال.
+
+التواصل: [PUT YOUR CONTACT EMAIL HERE]
+
+----------------------------------------------------------------------
+
+Privacy Policy — Shia Prayer & Quran
+Last updated: 9 December 2026
+
+Summary: This app collects no data, transmits no data, and contains no ads or trackers. It does not even hold internet permission and works entirely offline.
+
+Location: If you grant location permission, your location is used only on your device to calculate prayer times and Qibla direction. It is never stored on any server, never sent anywhere, and never leaves your phone. You can use the app without location permission via the city list or manual coordinates.
+
+Data stored on your device: alert settings, chosen city/coordinates, Quran reading position, and chosen adhan audio file. It never leaves your device and is deleted on uninstall.
+
+Audio files: If you pick an adhan file from your phone, the app reads it locally only to play it at prayer time; it is not copied or transmitted.
+
+Third parties: No third-party services, advertising or analytics libraries; no data shared with anyone.
+
+Children: Religious reference content; no data collected from any user, including children.
+
+Contact: [PUT YOUR CONTACT EMAIL HERE]
